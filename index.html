@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astra - Oracle Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="chat-card">
+    <header class="chat-header">
+      <h1>🔮 Astra's Oracle</h1>
+      <p>Interactive Future Teller Chat</p>
+    </header>
+
+    <!-- Initial Profile Setup (Hidden after start) -->
+    <section id="setupSection" class="setup-container">
+      <input type="text" id="userName" placeholder="Your Name (e.g., Alex)" required>
+      <input type="date" id="userBirthdate" required>
+      <button onclick="startChatSession()">Start Reading</button>
+    </section>
+
+    <!-- Active Chat Feed -->
+    <section id="chatSection" class="chat-container hidden">
+      <div id="chatHistory" class="chat-history"></div>
+      
+      <form id="chatForm" onsubmit="handleUserMessage(event)" class="chat-input-row">
+        <input type="text" id="userInput" placeholder="Ask Astra a question..." autocomplete="off" required>
+        <button type="submit" id="sendBtn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

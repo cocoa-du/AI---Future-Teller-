@@ -1,0 +1,109 @@
+:root {
+  --bg-color: #0f0c1b;
+  --card-bg: #1d1836;
+  --accent-color: #a29bfe;
+  --user-msg-bg: #4834d4;
+  --ai-msg-bg: #282147;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.chat-card {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(122, 62, 230, 0.25);
+  width: 90%;
+  max-width: 480px;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #33295c;
+}
+
+.chat-header h1 { margin: 0; font-size: 1.4rem; color: #b784a7; text-align: center; }
+.chat-header p { margin: 4px 0 1rem; font-size: 0.85rem; color: var(--accent-color); text-align: center; }
+
+.setup-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 2rem;
+}
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+.chat-history {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Chat Bubbles */
+.message {
+  padding: 10px 14px;
+  border-radius: 12px;
+  max-width: 80%;
+  line-height: 1.4;
+  font-size: 0.95rem;
+  word-wrap: break-word;
+}
+
+.message.user {
+  background: var(--user-msg-bg);
+  align-self: flex-end;
+  border-bottom-right-radius: 2px;
+}
+
+.message.assistant {
+  background: var(--ai-msg-bg);
+  align-self: flex-start;
+  border-bottom-left-radius: 2px;
+  border-left: 3px solid var(--accent-color);
+}
+
+.chat-input-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #4834d4;
+  background: #0f0c1b;
+  color: #fff;
+  color-scheme: dark;
+}
+
+.chat-input-row input { flex: 1; }
+
+button {
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hidden { display: none !important; }
